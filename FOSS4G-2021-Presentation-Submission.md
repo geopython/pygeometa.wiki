@@ -8,11 +8,7 @@ pygeometa provides a lightweight and Pythonic approach for users to easily creat
 
 For developers, pygeometa provides a Pythonic API that allows developers to tightly couple metadata generation within their systems and integrate nicely into metadata production pipelines.
 
-The project supports various metadata formats out of the box including ISO 19115, the WMO Core Metadata Profile, and the WIGOS Metadata Standard. Can't find the format you're looking for? Element(s) missing from a given format? Feel free to open an issue!
-
-pygeometa has minimal dependencies (install is less than 50K), and provides a flexible extension mechanism leveraging the Jinja2 templating system.
-
-pygeometa is open source and released under an MIT license.
+The project supports various metadata formats out of the box including ISO 19115, STAC, the WMO Core Metadata Profile, and the WIGOS Metadata Standard. pygeometa has minimal dependencies (install is less than 50K), and provides a flexible extension mechanism leveraging the Jinja2 templating system. pygeometa is open source and released under an MIT license.
 
 This presentation will provide an overview of the project as well as key usage examples in open data and EO communities/projects.
 
